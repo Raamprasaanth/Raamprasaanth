@@ -1,4 +1,40 @@
-## Hi there 👋
+# Hi, I'm Raamprasaanth 👋
+
+## About Me
+🎓 B.Tech Biotechnology Student
+
+🔬 Interested in:
+- Computational Biotechnology
+- Bioinformatics
+- Machine Learning
+- Drug Discovery
+- Genomics
+
+## Skills
+- Python
+- Biopython
+- Data Analysis
+- Research Methodology
+- Molecular Docking
+
+## Projects
+🧬 Piper Betel Anti-inflammatory Study
+
+💊 IoT-Based Automatic Drug Dispenser
+
+
+## Achievements
+🏆 NPTEL Elite + Silver
+
+🏆 MSME Idea Hackathon Participant
+
+## Current Goals
+- Computational Biology Portfolio
+- Research Publications
+- Open Source Contributions
+
+## Contact
+📧 raamprasaanths7607@gmail.com
 
 <!--
 **Raamprasaanth/Raamprasaanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
